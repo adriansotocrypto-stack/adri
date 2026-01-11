@@ -1,0 +1,7 @@
+{
+  "name": "Copy of MODAS AMG - Premium Fashion Store",
+  "description": "Una tienda e-commerce de calzado premium con panel de administración para gestionar productos, fotos y categorías.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
